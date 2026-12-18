@@ -13,7 +13,7 @@ gruppentext = {
   anrede: "Liebe Freunde der Schönstatt Männerliga",
   text: "Herzliche Weihnachtsgrüsse und besten Dank für die schöne gemeinsame Zeit in Brig und die wertvollen Impulse von Pater Klaus. Auf ein neues Jahr mit guter Gesundheit und erfüllenden Einkehrtagen! Gottes Segen",
   schluss: "Frohe Weihnachten und einen guten Rutsch ins 2027",
-  signatur: "Jürg",
+  signatur: "Louis & Jürg",
   footer: "",
   titel1: "Bild 1",
   titel2: "Bild 2",
