@@ -9,7 +9,7 @@
    ============================================================ */
 gruppentext = {
   label: "Freundeskreis",
-  badge: "Weihnachts- & Neujahrsgruss",
+  badge: "Festtagswunsch",
   anrede: "Liebe Freunde des Klosters Sankt Scholastika und der Familie Mariens",
   text: "Wir wünschen euch besinnliche Weihnachten und ein frohes, gesundes neues Jahr. Danke für die schönen Stunden im vergangenen Jahr – wir freuen uns auf alles, was 2027 bringt, und auf schöne gemeinsame Erlebnisse in Tübach!",
   schluss: "Frohe Weihnachten und einen guten Rutsch ins 2027",
